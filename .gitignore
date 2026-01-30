@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+
+filamentos.json
+custos.json
+orcamento.pdf
+.idea/
+
+
